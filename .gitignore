@@ -27,3 +27,10 @@ dist-ssr
 src/data.js
 src/service/appwrite(temp)
 src/service/appwrite(temp)/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
